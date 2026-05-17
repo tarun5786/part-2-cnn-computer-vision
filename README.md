@@ -2,7 +2,6 @@
 
 A convolutional neural network that classifies car surface images into four categories: **Normal**, **Dent**, **Scratch**, and **Stain** using transfer learning with MobileNetV2.
 
-Dataset source:https://drive.google.com/drive/folders/1akV6po4Nrgkc3yQrJkzA6cJlV-wBvUYs?usp=sharing
 ---
 
 ## Repository Structure
@@ -228,3 +227,6 @@ Run all cells from top to bottom. Output images are saved to `results/` and `sam
 | Matplotlib / Seaborn | Visualisations |
 | scikit-learn | Train/test split, confusion matrix |
 | Pillow | Image loading |
+
+---
+Dataset source: https://drive.google.com/drive/folders/1akV6po4Nrgkc3yQrJkzA6cJlV-wBvUYs?usp=sharing
